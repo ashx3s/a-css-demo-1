@@ -1,0 +1,33 @@
+/* Background Color for whole page */
+body {
+  background-color: ghostwhite;
+}
+
+/* Background color for text box section */
+.text-box {
+  background-color: crimson;
+  color: ghostwhite;
+  /* padding is space within */
+  padding: 10px 20px;
+  /* margin is space outside */
+  margin: 20px 0px;
+  border-radius: 15px;
+  box-shadow: 4px 5px 10px #282224;
+  width: 350px;
+}
+
+.text-box a {
+  background-color: ghostwhite;
+  color: crimson;
+  padding: 5px 10px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  width: fit-content;
+}
+/* List spacing and indentation */
+
+.list li {
+  margin: 10px 0;
+}
